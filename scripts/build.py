@@ -222,6 +222,11 @@ def main() -> int:
     dry = "--feed-only" in sys.argv
     failed = []
 
+    # un episodi desapareix del feed quan s'esborra el seu fitxer
+    present = {p.stem for p in EPISODES.glob("*.md")}
+    for gone in [k for k in state if k not in present]:
+        del state[gone]
+
     for path in sorted(EPISODES.glob("*.md")):
         try:
             ep = parse_episode(path)

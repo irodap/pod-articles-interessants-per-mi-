@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<channel>
+<title>Artículos de UX e innovación</title>
+<link>https://irodap.github.io/pod-articles-interessants-per-mi-/</link>
+<language>es</language>
+<description>Resumen y lectura semanal, en castellano, de los artículos más relevantes de mis boletines de UX, diseño y producto. Feed personal generado automáticamente; cada episodio enlaza a los artículos originales.</description>
+<itunes:summary>Resumen y lectura semanal, en castellano, de los artículos más relevantes de mis boletines de UX, diseño y producto. Feed personal generado automáticamente; cada episodio enlaza a los artículos originales.</itunes:summary>
+<itunes:author>Jordi</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+<itunes:block>yes</itunes:block>
+<itunes:category text="Technology"/>
+<itunes:image href="https://irodap.github.io/pod-articles-interessants-per-mi-/cover.png"/>
+<image><url>https://irodap.github.io/pod-articles-interessants-per-mi-/cover.png</url><title>Artículos de UX e innovación</title><link>https://irodap.github.io/pod-articles-interessants-per-mi-/</link></image>
+<item>
+<title>Prueba de sonido</title>
+<guid isPermaLink="false">2026-12-13-prueba</guid>
+<pubDate>Sun, 13 Dec 2026 06:21:00 +0000</pubDate>
+<description>Episodio de prueba para comprobar que el podcast llega a la app y al reloj.</description>
+<content:encoded><![CDATA[<p>Episodio de prueba para comprobar que el podcast llega a la app y al reloj.</p><p>Artículos originales:</p><ul><li><a href="https://uxdesignweekly.com/">UX Design Weekly</a></li></ul>]]></content:encoded>
+<enclosure url="https://github.com/irodap/pod-articles-interessants-per-mi-/releases/download/audio/2026-12-13-prueba.mp3" length="160992" type="audio/mpeg"/>
+<itunes:duration>00:00:27</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+</channel>
+</rss>

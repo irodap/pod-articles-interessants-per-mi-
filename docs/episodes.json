@@ -1,0 +1,13 @@
+{
+ "2026-12-13-prueba": {
+  "id": "2026-12-13-prueba",
+  "hash": "0ab8173f5db96439",
+  "title": "Prueba de sonido",
+  "summary": "Episodio de prueba para comprobar que el podcast llega a la app y al reloj.",
+  "notes": "<p>Episodio de prueba para comprobar que el podcast llega a la app y al reloj.</p><p>Artículos originales:</p><ul><li><a href=\"https://uxdesignweekly.com/\">UX Design Weekly</a></li></ul>",
+  "pub": "2026-12-13T06:21:00+00:00",
+  "bytes": 160992,
+  "duration": 26.832,
+  "url": "https://github.com/irodap/pod-articles-interessants-per-mi-/releases/download/audio/2026-12-13-prueba.mp3"
+ }
+}

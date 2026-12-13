@@ -18,7 +18,7 @@
 <pubDate>Sun, 13 Dec 2026 06:21:00 +0000</pubDate>
 <description>Episodio de prueba para comprobar que el podcast llega a la app y al reloj.</description>
 <content:encoded><![CDATA[<p>Episodio de prueba para comprobar que el podcast llega a la app y al reloj.</p><p>Artículos originales:</p><ul><li><a href="https://uxdesignweekly.com/">UX Design Weekly</a></li></ul>]]></content:encoded>
-<enclosure url="https://github.com/irodap/pod-articles-interessants-per-mi-/releases/download/audio/2026-12-13-prueba.mp3" length="160992" type="audio/mpeg"/>
+<enclosure url="https://irodap.github.io/pod-articles-interessants-per-mi-/audio/2026-12-13-prueba.mp3" length="160992" type="audio/mpeg"/>
 <itunes:duration>00:00:27</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
 </item>

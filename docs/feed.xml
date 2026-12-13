@@ -13,13 +13,13 @@
 <itunes:image href="https://irodap.github.io/pod-articles-interessants-per-mi-/cover.png"/>
 <image><url>https://irodap.github.io/pod-articles-interessants-per-mi-/cover.png</url><title>Artículos de UX e innovación</title><link>https://irodap.github.io/pod-articles-interessants-per-mi-/</link></image>
 <item>
-<title>Prueba de sonido</title>
-<guid isPermaLink="false">2026-12-13-prueba</guid>
-<pubDate>Sun, 13 Dec 2026 06:21:00 +0000</pubDate>
-<description>Episodio de prueba para comprobar que el podcast llega a la app y al reloj.</description>
-<content:encoded><![CDATA[<p>Episodio de prueba para comprobar que el podcast llega a la app y al reloj.</p><p>Artículos originales:</p><ul><li><a href="https://uxdesignweekly.com/">UX Design Weekly</a></li></ul>]]></content:encoded>
-<enclosure url="https://irodap.github.io/pod-articles-interessants-per-mi-/audio/2026-12-13-prueba.mp3" length="160992" type="audio/mpeg"/>
-<itunes:duration>00:00:27</itunes:duration>
+<title>Resumen semanal · 13 de diciembre de 2026</title>
+<guid isPermaLink="false">2026-12-13-resumen-semanal</guid>
+<pubDate>Sun, 13 Dec 2026 06:30:00 +0000</pubDate>
+<description>Diez artículos de la semana en cuatro ideas: el criterio cuando producir es barato, el diseño cerca del código, cómo decidir en grupo y qué callan los usuarios.</description>
+<content:encoded><![CDATA[<p>Diez artículos de la semana en cuatro ideas: el criterio cuando producir es barato, el diseño cerca del código, cómo decidir en grupo y qué callan los usuarios.</p><p>Artículos originales:</p><ul><li><a href="https://www.gabrielvaldivia.com/notes/the-discipline-of-deletion">The discipline of deletion</a> (Gabriel Valdivia — UX Design Weekly y UX Collective)</li><li><a href="https://uxdesign.cc/the-designer-you-cant-afford-to-cut-fee56bbb4beb">The designer you can&#x27;t afford to cut</a> (Dolphia — UX Collective)</li><li><a href="https://www.interactius.com/miradas/cultura-organizacional/organizaciones-aumentadas-deciden-mejor">Las organizaciones aumentadas no producen más: deciden mejor</a> (Adrián Yanes — Interactius)</li><li><a href="https://elchdl.com/notes/essays/designers-in-the-repo/">Will designers be granted access to the code repository?</a> (elchdl — UX Design Weekly y UX Collective)</li><li><a href="https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/">How To Prevent Drift in Your Design System</a> (TJ Pitre — UX Design Weekly)</li><li><a href="https://uxdesign.cc/the-people-who-hold-design-systems-together-5cca9f694111">The people who hold design systems together</a> (Chris R Becker — UX Collective)</li><li><a href="https://www.mindtheproduct.com/why-a-room-full-of-smart-people-makes-worse-decisions-and-what-to-do-about-it-by-oleksandra">Why a room full of smart people makes worse decisions, and what to do about it</a> (Oleksandra Pariy — Mind the Product)</li><li><a href="https://www.interactius.com/miradas/cultura-organizacional/competencia-individual-inteligencia-colectiva">De la competencia individual a la inteligencia colectiva</a> (Lucho Domínguez — Interactius)</li><li><a href="https://uxdesign.cc/weve-designed-away-the-disagreement-df7602d58434">We&#x27;ve designed away the disagreement</a> (Aurélie Radom — UX Collective)</li><li><a href="https://www.mindtheproduct.com/treat-the-reason-users-give-you-as-a-symptom">What to do when surveys and customer behaviour tell different stories</a> (Soyoon Park — Mind the Product)</li></ul><p>No incluidos:</p><ul><li>We&#x27;ve designed away the disagreement: artículo solo para miembros de Medium; se comenta únicamente la introducción, que es lo que está en abierto.</li></ul>]]></content:encoded>
+<enclosure url="https://irodap.github.io/pod-articles-interessants-per-mi-/audio/2026-12-13-resumen-semanal.mp3" length="2536416" type="audio/mpeg"/>
+<itunes:duration>00:07:03</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
 </item>
 </channel>

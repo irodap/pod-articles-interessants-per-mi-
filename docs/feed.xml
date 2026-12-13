@@ -22,5 +22,35 @@
 <itunes:duration>00:07:03</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
 </item>
+<item>
+<title>A fondo · La deriva en los sistemas de diseño cuando escribe un agente</title>
+<guid isPermaLink="false">2026-12-13-a-fondo-1-deriva-sistema-diseno</guid>
+<pubDate>Sun, 13 Dec 2026 06:29:00 +0000</pubDate>
+<description>Análisis del artículo de TJ Pitre en el blog de Figma: qué plantea, cinco preguntas incómodas y cómo aplicarlo en un equipo pequeño.</description>
+<content:encoded><![CDATA[<p>Análisis del artículo de TJ Pitre en el blog de Figma: qué plantea, cinco preguntas incómodas y cómo aplicarlo en un equipo pequeño.</p><p>Artículos originales:</p><ul><li><a href="https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/">How To Prevent Drift in Your Design System</a> (TJ Pitre — UX Design Weekly)</li></ul>]]></content:encoded>
+<enclosure url="https://irodap.github.io/pod-articles-interessants-per-mi-/audio/2026-12-13-a-fondo-1-deriva-sistema-diseno.mp3" length="2430720" type="audio/mpeg"/>
+<itunes:duration>00:06:45</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>A fondo · ¿Deben los diseñadores entrar en el repositorio de código?</title>
+<guid isPermaLink="false">2026-12-13-a-fondo-2-disenadores-repositorio</guid>
+<pubDate>Sun, 13 Dec 2026 06:28:00 +0000</pubDate>
+<description>Análisis del ensayo de elchdl sobre diseñadores y código: su escala de cuatro niveles, cinco preguntas críticas y qué cambia para un equipo que trabaja con proveedores.</description>
+<content:encoded><![CDATA[<p>Análisis del ensayo de elchdl sobre diseñadores y código: su escala de cuatro niveles, cinco preguntas críticas y qué cambia para un equipo que trabaja con proveedores.</p><p>Artículos originales:</p><ul><li><a href="https://elchdl.com/notes/essays/designers-in-the-repo/">Will designers be granted access to the code repository?</a> (elchdl — UX Design Weekly y UX Collective)</li></ul>]]></content:encoded>
+<enclosure url="https://irodap.github.io/pod-articles-interessants-per-mi-/audio/2026-12-13-a-fondo-2-disenadores-repositorio.mp3" length="2498256" type="audio/mpeg"/>
+<itunes:duration>00:06:56</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>A fondo · Por qué una sala de gente brillante decide peor</title>
+<guid isPermaLink="false">2026-12-13-a-fondo-3-decisiones-en-grupo</guid>
+<pubDate>Sun, 13 Dec 2026 06:27:00 +0000</pubDate>
+<description>Análisis del artículo de Oleksandra Pariy en Mind the Product: los mecanismos que estropean las decisiones en grupo, cinco preguntas críticas y cómo probarlo en la próxima reunión.</description>
+<content:encoded><![CDATA[<p>Análisis del artículo de Oleksandra Pariy en Mind the Product: los mecanismos que estropean las decisiones en grupo, cinco preguntas críticas y cómo probarlo en la próxima reunión.</p><p>Artículos originales:</p><ul><li><a href="https://www.mindtheproduct.com/why-a-room-full-of-smart-people-makes-worse-decisions-and-what-to-do-about-it-by-oleksandra">Why a room full of smart people makes worse decisions, and what to do about it</a> (Oleksandra Pariy — Mind the Product)</li></ul>]]></content:encoded>
+<enclosure url="https://irodap.github.io/pod-articles-interessants-per-mi-/audio/2026-12-13-a-fondo-3-decisiones-en-grupo.mp3" length="2542032" type="audio/mpeg"/>
+<itunes:duration>00:07:04</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
 </channel>
 </rss>

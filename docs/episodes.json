@@ -8,5 +8,35 @@
   "pub": "2026-12-13T06:30:00+00:00",
   "bytes": 2536416,
   "duration": 422.736
+ },
+ "2026-12-13-a-fondo-1-deriva-sistema-diseno": {
+  "id": "2026-12-13-a-fondo-1-deriva-sistema-diseno",
+  "hash": "ae65c2063c5b4026",
+  "title": "A fondo · La deriva en los sistemas de diseño cuando escribe un agente",
+  "summary": "Análisis del artículo de TJ Pitre en el blog de Figma: qué plantea, cinco preguntas incómodas y cómo aplicarlo en un equipo pequeño.",
+  "notes": "<p>Análisis del artículo de TJ Pitre en el blog de Figma: qué plantea, cinco preguntas incómodas y cómo aplicarlo en un equipo pequeño.</p><p>Artículos originales:</p><ul><li><a href=\"https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/\">How To Prevent Drift in Your Design System</a> (TJ Pitre — UX Design Weekly)</li></ul>",
+  "pub": "2026-12-13T06:29:00+00:00",
+  "bytes": 2430720,
+  "duration": 405.12
+ },
+ "2026-12-13-a-fondo-2-disenadores-repositorio": {
+  "id": "2026-12-13-a-fondo-2-disenadores-repositorio",
+  "hash": "9d1c0b305e5a1f21",
+  "title": "A fondo · ¿Deben los diseñadores entrar en el repositorio de código?",
+  "summary": "Análisis del ensayo de elchdl sobre diseñadores y código: su escala de cuatro niveles, cinco preguntas críticas y qué cambia para un equipo que trabaja con proveedores.",
+  "notes": "<p>Análisis del ensayo de elchdl sobre diseñadores y código: su escala de cuatro niveles, cinco preguntas críticas y qué cambia para un equipo que trabaja con proveedores.</p><p>Artículos originales:</p><ul><li><a href=\"https://elchdl.com/notes/essays/designers-in-the-repo/\">Will designers be granted access to the code repository?</a> (elchdl — UX Design Weekly y UX Collective)</li></ul>",
+  "pub": "2026-12-13T06:28:00+00:00",
+  "bytes": 2498256,
+  "duration": 416.376
+ },
+ "2026-12-13-a-fondo-3-decisiones-en-grupo": {
+  "id": "2026-12-13-a-fondo-3-decisiones-en-grupo",
+  "hash": "074df6a2d2c9c3f1",
+  "title": "A fondo · Por qué una sala de gente brillante decide peor",
+  "summary": "Análisis del artículo de Oleksandra Pariy en Mind the Product: los mecanismos que estropean las decisiones en grupo, cinco preguntas críticas y cómo probarlo en la próxima reunión.",
+  "notes": "<p>Análisis del artículo de Oleksandra Pariy en Mind the Product: los mecanismos que estropean las decisiones en grupo, cinco preguntas críticas y cómo probarlo en la próxima reunión.</p><p>Artículos originales:</p><ul><li><a href=\"https://www.mindtheproduct.com/why-a-room-full-of-smart-people-makes-worse-decisions-and-what-to-do-about-it-by-oleksandra\">Why a room full of smart people makes worse decisions, and what to do about it</a> (Oleksandra Pariy — Mind the Product)</li></ul>",
+  "pub": "2026-12-13T06:27:00+00:00",
+  "bytes": 2542032,
+  "duration": 423.672
  }
 }

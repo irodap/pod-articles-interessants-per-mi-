@@ -34,7 +34,9 @@ OWNER, NAME = REPO.split("/")
 SITE = f"https://{OWNER}.github.io/{NAME}"
 RELEASE_TAG = "audio"
 DEFAULT_VOICE = "es-ES-AlvaroNeural"
-KEEP_EPISODES = 60  # episodis que es mantenen al feed
+KEEP_EPISODES = 60  # màxim d'episodis al feed
+AUDIO_BUDGET = 700 * 1024 * 1024  # GitHub Pages admet 1 GB; l'àudio antic queda a la release
+AUDIO_DIR = DOCS / "audio"
 
 SHOW_TITLE = "Artículos de UX e innovación"
 SHOW_DESC = (
@@ -144,8 +146,37 @@ def hms(seconds: float) -> str:
     return f"{s // 3600:02d}:{s % 3600 // 60:02d}:{s % 60:02d}"
 
 
-def build_feed(state: dict) -> str:
-    eps = sorted(state.values(), key=lambda e: e["pub"], reverse=True)[:KEEP_EPISODES]
+def select_episodes(state: dict) -> list:
+    """Episodis més recents que caben al pressupost d'espai de GitHub Pages."""
+    chosen, total = [], 0
+    for e in sorted(state.values(), key=lambda e: e["pub"], reverse=True):
+        if len(chosen) >= KEEP_EPISODES or total + e["bytes"] > AUDIO_BUDGET:
+            break
+        chosen.append(e)
+        total += e["bytes"]
+    return chosen
+
+
+def fetch_audio(eps: list) -> None:
+    """Deixa a docs/audio els MP3 del feed (Pages els serveix com a audio/mpeg)."""
+    AUDIO_DIR.mkdir(parents=True, exist_ok=True)
+    for e in eps:
+        name = f"{e['id']}.mp3"
+        dest = AUDIO_DIR / name
+        if dest.exists():
+            continue
+        local = OUT / name
+        if local.exists():
+            dest.write_bytes(local.read_bytes())
+        else:
+            subprocess.run(
+                ["gh", "release", "download", RELEASE_TAG, "-R", REPO,
+                 "-p", name, "-D", str(AUDIO_DIR)],
+                check=True,
+            )
+
+
+def build_feed(eps: list) -> str:
     x = html.escape
     out = [
         '<?xml version="1.0" encoding="UTF-8"?>',
@@ -174,7 +205,8 @@ def build_feed(state: dict) -> str:
             f"<pubDate>{format_datetime(pub)}</pubDate>",
             f"<description>{x(e.get('summary') or e['title'])}</description>",
             f"<content:encoded><![CDATA[{e['notes']}]]></content:encoded>",
-            f'<enclosure url="{x(e["url"])}" length="{e["bytes"]}" type="audio/mpeg"/>',
+            f'<enclosure url="{SITE}/audio/{x(e["id"])}.mp3" length="{e["bytes"]}" '
+            f'type="audio/mpeg"/>',
             f"<itunes:duration>{hms(e['duration'])}</itunes:duration>",
             "<itunes:explicit>false</itunes:explicit>",
             "</item>",
@@ -221,13 +253,15 @@ def main() -> int:
             "pub": pub_date(ep).isoformat(),
             "bytes": mp3.stat().st_size,
             "duration": MP3(str(mp3)).info.length,
-            "url": f"https://github.com/{REPO}/releases/download/{RELEASE_TAG}/{mp3.name}",
         }
 
     STATE.write_text(json.dumps(state, ensure_ascii=False, indent=1), encoding="utf-8")
-    (DOCS / "feed.xml").write_text(build_feed(state), encoding="utf-8")
+    eps = select_episodes(state)
+    if not dry:
+        fetch_audio(eps)
+    (DOCS / "feed.xml").write_text(build_feed(eps), encoding="utf-8")
     (DOCS / ".nojekyll").touch()
-    print(f"Feed amb {len(state)} episodis: {SITE}/feed.xml")
+    print(f"Feed amb {len(eps)} episodis: {SITE}/feed.xml")
     return 1 if failed else 0
 
 

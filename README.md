@@ -5,7 +5,7 @@ guions en castellà a partir dels butlletins; GitHub Actions els converteix en �
 i actualitza el feed.
 
 - Feed: https://irodap.github.io/pod-articles-interessants-per-mi-/feed.xml
-- Àudio: fitxers de la release `audio` (no es desen al repositori)
+- Àudio: es publica a GitHub Pages (`/audio/`); l'arxiu complet és a la release `audio` i no es desa al repositori
 
 ## Com funciona
 

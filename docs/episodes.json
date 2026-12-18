@@ -38,5 +38,45 @@
   "pub": "2026-12-13T06:27:00+00:00",
   "bytes": 2542032,
   "duration": 423.672
+ },
+ "2026-12-18-a-fondo-1-primera-maqueta": {
+  "id": "2026-12-18-a-fondo-1-primera-maqueta",
+  "hash": "5ad79569fb95b2d6",
+  "title": "A fondo · La primera maqueta manda: por qué limpiar después llega tarde",
+  "summary": "Análisis del artículo de Mathieu Poli en UX Collective sobre el apego a la primera maqueta generada por inteligencia artificial: qué plantea, seis preguntas y cómo aplicarlo en un equipo pequeño.",
+  "notes": "<p>Análisis del artículo de Mathieu Poli en UX Collective sobre el apego a la primera maqueta generada por inteligencia artificial: qué plantea, seis preguntas y cómo aplicarlo en un equipo pequeño.</p><p>Artículos originales:</p><ul><li><a href=\"https://uxdesign.cc/temp-love-why-de-slopping-comes-too-late-20179c9fbcdc\">Temp love: why de-slopping comes too late</a> (Mathieu Poli — UX Collective)</li></ul>",
+  "pub": "2026-12-18T06:29:00+00:00",
+  "bytes": 3220992,
+  "duration": 536.832
+ },
+ "2026-12-18-a-fondo-2-sistema-como-infraestructura": {
+  "id": "2026-12-18-a-fondo-2-sistema-como-infraestructura",
+  "hash": "55dd0abedd4792ee",
+  "title": "A fondo · El sistema de diseño como infraestructura",
+  "summary": "Análisis del artículo de Mariusz Cieśla sobre qué le pasa a un sistema de diseño cuando su lector principal es un agente: qué plantea, seis preguntas y cómo aplicarlo en un equipo pequeño que trabaja con proveedores.",
+  "notes": "<p>Análisis del artículo de Mariusz Cieśla sobre qué le pasa a un sistema de diseño cuando su lector principal es un agente: qué plantea, seis preguntas y cómo aplicarlo en un equipo pequeño que trabaja con proveedores.</p><p>Artículos originales:</p><ul><li><a href=\"https://writing.mariusz.cc/design-systems-as-infrastructure/\">Design systems as infrastructure</a> (Mariusz Cieśla — UX Collective)</li></ul>",
+  "pub": "2026-12-18T06:28:00+00:00",
+  "bytes": 3295152,
+  "duration": 549.192
+ },
+ "2026-12-18-a-fondo-3-observar-usuarios": {
+  "id": "2026-12-18-a-fondo-3-observar-usuarios",
+  "hash": "26a64b9a918d966a",
+  "title": "A fondo · Observar a una persona usando tu producto",
+  "summary": "Análisis del artículo de Jan Miksovsky sobre por qué casi nadie observa a sus usuarios y cómo hacerlo con un solo participante: qué plantea, seis preguntas y cómo aplicarlo cuando el producto lo construye un proveedor.",
+  "notes": "<p>Análisis del artículo de Jan Miksovsky sobre por qué casi nadie observa a sus usuarios y cómo hacerlo con un solo participante: qué plantea, seis preguntas y cómo aplicarlo cuando el producto lo construye un proveedor.</p><p>Artículos originales:</p><ul><li><a href=\"https://jan.miksovsky.com/posts/2026/11-23-observing-users.html\">Watching users is how you make products better</a> (Jan Miksovsky — UX Collective)</li></ul>",
+  "pub": "2026-12-18T06:27:00+00:00",
+  "bytes": 3061152,
+  "duration": 510.192
+ },
+ "2026-12-18-resumen-semanal": {
+  "id": "2026-12-18-resumen-semanal",
+  "hash": "314b37a96be5d049",
+  "title": "Resumen semanal · 18 de diciembre de 2026",
+  "summary": "Nueve artículos de la semana en cuatro ideas: usar la inteligencia artificial es un oficio, lo importante se decide antes de generar, hay que volver a mirar a la gente y la estructura y el coste también son diseño.",
+  "notes": "<p>Nueve artículos de la semana en cuatro ideas: usar la inteligencia artificial es un oficio, lo importante se decide antes de generar, hay que volver a mirar a la gente y la estructura y el coste también son diseño.</p><p>Artículos originales:</p><ul><li><a href=\"https://www.nngroup.com/articles/ai-ux-getting-started/\">AI for UX: Getting Started</a> (Tanner Kohler — UX Design Weekly)</li><li><a href=\"https://www.figma.com/blog/how-leaders-are-approaching-ai-adoption-that-endures/\">How leaders are approaching AI adoption that endures</a> (Figma (Emily Campbell y Andrew Hogan) — UX Design Weekly)</li><li><a href=\"https://hcokim.com/ai-design\">Product design in an AI world</a> (Harold Kim — UX Design Weekly y UX Collective)</li><li><a href=\"https://uxdesign.cc/temp-love-why-de-slopping-comes-too-late-20179c9fbcdc\">Temp love: why de-slopping comes too late</a> (Mathieu Poli — UX Collective)</li><li><a href=\"https://writing.mariusz.cc/design-systems-as-infrastructure/\">Design systems as infrastructure</a> (Mariusz Cieśla — UX Collective)</li><li><a href=\"https://uxdesign.cc/the-human-centered-approach-designers-bring-to-ai-evals-bb92a2244265\">The human-centered approach designers bring to AI evals</a> (Arin Bhowmick — UX Collective)</li><li><a href=\"https://jan.miksovsky.com/posts/2026/11-23-observing-users.html\">Watching users is how you make products better</a> (Jan Miksovsky — UX Collective)</li><li><a href=\"https://www.mindtheproduct.com/your-org-chart-ships-with-your-product-leading-product-at-the-org-level\">How to spot when your team structure is causing your product problems</a> (Nesrine Changuel y Gabriel Szanto — Mind the Product)</li><li><a href=\"https://www.mindtheproduct.com/the-product-managers-guide-to-token-aware-product-design\">The Product Manager&#x27;s guide to token-aware product design</a> (Eshaan Jain — Mind the Product)</li></ul><p>No incluidos:</p><ul><li>Five skills you can&#x27;t install (Adobe Design, vía UX Design Weekly): no se ha podido abrir la página y no se han buscado copias; queda fuera.</li><li>A forklift to pick a daisy y Form follows prompt (UX Collective): no se han podido abrir los artículos; solo era visible una frase del editorial, así que no se comentan.</li><li>How leaders are approaching AI adoption that endures (Figma): es un extracto editado de un seminario web; se comenta solo el extracto publicado.</li><li>Why a room full of smart people makes worse decisions (Mind the Product): repetido en el Digest de esta semana, ya se comentó en la entrega del 13 de diciembre.</li><li>Descartados por criterio editorial: contratación de product managers en 2026 (empleo), los episodios de pódcast de Mind the Product sin texto propio, el artículo de Smashing Magazine sobre diseño plano (tendencias visuales, menos aplicable) y las piezas de UX Collective sobre codicia, escritura y carrera.</li></ul><p>Avisos:</p><ul><li>Interactius – Liminal Thinkers: no ha llegado ningún boletín entre el 11 y el 18 de diciembre (el último es del 10 de diciembre y ya se comentó) y en su web no hay artículos nuevos.</li><li>UX Collective: el boletín no aparece en Gmail esta semana; se ha leído el número del 14 de diciembre en su web.</li></ul>",
+  "pub": "2026-12-18T06:30:00+00:00",
+  "bytes": 2898000,
+  "duration": 483.0
  }
 }

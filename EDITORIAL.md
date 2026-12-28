@@ -28,17 +28,37 @@ casos d'èxit o textos que acaben demanant contractar un servei, i enllaços de 
 
 Un article que surt a més d'un butlletí es comenta una sola vegada (indicar tots dos a `via`).
 
+## Temes prioritaris
+
+Aquests temes defineixen què és "rellevant", tant per al resum com per als "A fondo". Tots pesen igual:
+
+1. Disseny de serveis i UX estratègic.
+2. Orientació al negoci i presa de decisions estratègiques.
+3. Mesurar l'èxit i l'impacte de negoci.
+4. Recerca d'usuari eficient i pragmàtica.
+5. Millora de la metodologia i del procés de disseny i creació de productes, serveis o experiències,
+   especialment amb l'aplicació de la IA.
+6. Exemples de governs i sector públic.
+7. Com la IA pot millorar la relació amb usuaris i ciutadans (experiència de client): xatbots, web agèntica, etc.
+
+Com s'apliquen:
+
+- Un article que toca un o més d'aquests temes passa davant de qualsevol altre. Com més temes toca i més
+  directament, més amunt.
+- Un article que no en toca cap només entra al resum si falten articles per arribar a 8, i mai té "A fondo".
+  Això inclou temes que abans es prioritzaven, com els sistemes de disseny o l'ofici visual, tret que
+  l'article els tracti des d'un dels set temes (per exemple, l'impacte de negoci d'un sistema de disseny).
+- En cas d'empat, passa davant el que surt a més d'un butlletí o n'encapçala un, i després el més aplicable
+  a un equip petit d'UX i disseny de serveis del sector públic.
+
 ## Entrega de cada setmana
 
-1. **Resum setmanal** (`order: 0`, fitxer `AAAA-MM-DD-resumen-semanal.md`): els 8–10 articles més rellevants,
-   agrupats per idees comunes, amb una lectura pròpia de què els connecta i, al final, quins val la pena llegir sencers.
-   Uns 1.100–1.400 paraules.
+1. **Resum setmanal** (`order: 0`, fitxer `AAAA-MM-DD-resumen-semanal.md`): els 8–10 articles més rellevants
+   segons els temes prioritaris, agrupats per idees comunes, amb una lectura pròpia de què els connecta i,
+   al final, quins val la pena llegir sencers. Uns 1.100–1.400 paraules.
 2. **Dos o tres episodis "A fondo"** (`order: 1, 2, 3`, fitxer `AAAA-MM-DD-a-fondo-N-tema.md`): un per a cadascun
-   dels articles més rellevants i populars. Uns 1.000–1.400 paraules cadascun.
-
-Criteris de rellevància i popularitat: surt a més d'un butlletí, o encapçala un butlletí; és aplicable a un equip
-petit d'UX i disseny de serveis; tracta sistemes de disseny, recerca amb usuaris, presa de decisions o IA en el
-procés de disseny. Només es pot fer "A fondo" d'un article que s'ha pogut llegir sencer.
+   dels articles que millor encaixen amb els temes prioritaris. Uns 1.000–1.400 paraules cadascun.
+   Només es pot fer "A fondo" d'un article que s'ha pogut llegir sencer.
 
 ## Com s'escriu
 
@@ -74,7 +94,8 @@ La durada ve de l'anàlisi, no de reproduir més contingut:
    i qui hi té interès? Què hi falta o què no es pregunta l'autor? On no s'aplica? Què costa de veritat aplicar-ho?
    Com encaixa amb els altres articles de la setmana?
 4. Distingir sempre què diu l'autor de què és opinió pròpia ("mi lectura es…", "yo añadiría…").
-5. Aplicació pràctica per a un equip petit, incloent el cas de treballar amb proveïdors externs o per a tercers.
+5. Aplicació pràctica per a un equip petit d'UX i disseny de serveis del sector públic, incloent el cas de
+   treballar amb proveïdors externs o per a tercers.
 6. Tancament: què me n'emporto i una sola acció concreta per provar.
 
 ## Publicació

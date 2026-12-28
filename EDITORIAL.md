@@ -13,11 +13,21 @@ Finestra: els 7 dies anteriors a l'execució.
 | UX Collective | `from:uxco@substack.com` | https://newsletter.uxdesign.cc/ |
 | Mind the Product | `from:team@mindtheproduct.com subject:"MTP Digest"` (només el Digest) | https://www.mindtheproduct.com/ |
 | Interactius – Liminal Thinkers | `from:hola@interactius.com` | https://www.interactius.com/miradas |
+| Jeff Gothelf (Continuous Learning) | `from:jgothelf@substack.com` | L'enllaç "View this post on the web" del correu |
+| The Design Compass (Gerry Scullion, This is HCD) | `from:thisishcd.com` | https://www.thisishcd.com/ |
 
 - Si un butlletí no surt a Gmail, buscar-lo al web. Si tampoc, indicar-ho al camp `missing` del resum.
 - Els enllaços de seguiment (substack.com/redirect, hubspot) s'han de resoldre fins a l'article. Els de HubSpot
   són massa llargs per obrir-los: localitzar l'article pel títol a la reserva web.
 - Interactius ja és en castellà.
+- **Butlletins que són l'article.** Jeff Gothelf i The Design Compass no són llistes d'enllaços: cada número és
+  un assaig propi. El número mateix és l'article candidat (títol, autor i enllaç a la versió web a `sources`), i
+  s'hi apliquen els mateixos límits que a qualsevol altre. Els enllaços secundaris que porti només compten si
+  passen el filtre.
+- **Ritmes diferents.** Jeff Gothelf surt aproximadament cada dues setmanes: que una setmana no n'hi hagi és
+  normal i no s'anota a `missing`. The Design Compass és setmanal i en Jordi s'hi va subscriure el 28 de desembre
+  de 2026; el remitent exacte dels números es confirmarà amb el primer que arribi (cercar també
+  `"Design Compass"`). Ignorar els correus de benvinguda, confirmació o promoció de cursos.
 
 ## Què entra i què no
 

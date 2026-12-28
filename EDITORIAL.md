@@ -15,6 +15,8 @@ Finestra: els 7 dies anteriors a l'execució.
 | Interactius – Liminal Thinkers | `from:hola@interactius.com` | https://www.interactius.com/miradas |
 | Jeff Gothelf (Continuous Learning) | `from:jgothelf@substack.com` | L'enllaç "View this post on the web" del correu |
 | The Design Compass (Gerry Scullion, This is HCD) | `from:thisishcd.com` | https://www.thisishcd.com/ |
+| Design in government (blog de GOV.UK) | `from:gov.uk.blogs@notifications.service.gov.uk "Design in government"` | https://designnotes.blog.gov.uk/ |
+| Services in government (blog de GOV.UK) | `from:gov.uk.blogs@notifications.service.gov.uk "Services in government"` | https://services.blog.gov.uk/ |
 
 - Si un butlletí no surt a Gmail, buscar-lo al web. Si tampoc, indicar-ho al camp `missing` del resum.
 - Els enllaços de seguiment (substack.com/redirect, hubspot) s'han de resoldre fins a l'article. Els de HubSpot
@@ -28,6 +30,12 @@ Finestra: els 7 dies anteriors a l'execució.
   normal i no s'anota a `missing`. The Design Compass és setmanal i en Jordi s'hi va subscriure el 28 de desembre
   de 2026; el remitent exacte dels números es confirmarà amb el primer que arribi (cercar també
   `"Design Compass"`). Ignorar els correus de benvinguda, confirmació o promoció de cursos.
+- **Blogs de GOV.UK.** Envien un correu per cada article nou (arriben a la pestanya Actualitzacions de Gmail,
+  no a Social; la cerca per remitent els troba igualment). Cada correu és un article candidat: llegir-lo sencer
+  al web del blog. Publiquen poc (Design in government, cada un o dos mesos; Services in government no publicava
+  des de l'abril de 2025), de manera que el normal és que no hi hagi res i **no s'anota a `missing`**. Com a
+  reserva, mirar cada setmana la portada de tots dos blogs per si hi ha un article dels darrers 7 dies que no
+  hagi arribat per correu. Són la font principal del tema "Exemples de governs i sector públic".
 
 ## Què entra i què no
 

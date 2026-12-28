@@ -44,7 +44,12 @@ procés de disseny. Només es pot fer "A fondo" d'un article que s'ha pogut lleg
 
 - En castellà, pensat per a l'oïda: frases curtes, sense parèntesis, sense URL, sense taules ni llistes.
   Els títols en anglès es diuen traduïts al text; l'original va a `sources`.
-- Sempre s'anomena l'autor i el mitjà, i es remet a l'original (enllaç a `sources`).
+- Sempre s'anomena l'autor i el mitjà. L'enllaç a l'original va a `sources`; no cal dir-ho en veu a cada episodi.
+- **Entrada molt breu.** L'únic oient és en Jordi i ja coneix el format i els seus límits. Cada episodi comença
+  amb una sola frase que diu el tema (i, al resum, la setmana) i entra directament en matèria. No s'explica què és
+  l'episodi, com s'ha fet, quants butlletins s'han revisat, que és una anàlisi i no una lectura, ni que els
+  enllaços són a les notes. Les incidències (butlletí no trobat, article de pagament) es diuen en mitja frase
+  allà on toquen i es detallen a `missing` o `skipped`.
 
 ### Límits que no es poden passar
 
@@ -62,7 +67,7 @@ Els episodis són **anàlisi pròpia**, no una reproducció dels articles:
 
 La durada ve de l'anàlisi, no de reproduir més contingut:
 
-1. Entrada: de què va i avís que és una anàlisi pròpia, no una lectura.
+1. Entrada: una sola frase amb el tema. Sense avisos ni explicacions del format.
 2. Qui escriu i què defensa, en poques frases.
 3. Cinc o sis preguntes pròpies que vagin al moll de l'os, cadascuna amb una resposta raonada. Per exemple:
    és un problema nou o un de vell amb un altre nom? Quin és exactament el mecanisme? Quina evidència ho sosté

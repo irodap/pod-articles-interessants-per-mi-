@@ -46,6 +46,17 @@ casos d'èxit o textos que acaben demanant contractar un servei, i enllaços de 
 
 Un article que surt a més d'un butlletí es comenta una sola vegada (indicar tots dos a `via`).
 
+### Enllaços a podcasts i vídeos
+
+No es pot escoltar àudio ni veure vídeo: només compta el text que hi hagi a la pàgina.
+
+- **Amb transcripció completa** (o un resum escrit extens): es tracta com qualsevol article i pot tenir "A fondo".
+- **Només amb notes de l'episodi** (descripció, llista de temes): pot sortir al resum en una o dues frases,
+  dient que és un podcast o un vídeo i que el comentari es basa en les notes. Mai té "A fondo". S'indica també
+  a `skipped` ("podcast sense transcripció: comentat a partir de les notes").
+- Un article de lectura passa sempre davant d'un podcast o vídeo sense transcripció.
+- No es reconstrueix ni s'inventa el que s'hi diu a partir de les notes, i no es fa cap versió traduïda de l'episodi.
+
 ## Temes prioritaris
 
 Aquests temes defineixen què és "rellevant", tant per al resum com per als "A fondo". Tots pesen igual:
